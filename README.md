@@ -8,7 +8,7 @@ A modern audio remixer for Android, designed for effortless
 music customization and real-time listening.
 
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/Version-1.0.7-6366F1?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.0.8-6366F1?style=flat-square)
 ![Status](https://img.shields.io/badge/Development-Active-22C55E?style=flat-square)
 
 [Google Play](https://play.google.com/store/apps/details?id=com.tienanh109.t4z8ra) · [Become a Tester](https://play.google.com/apps/testing/com.tienanh109.t4z8ra) · [Join the Community](https://groups.google.com/g/t4z8ra/)
@@ -63,12 +63,7 @@ Experimental features may change or be removed in future updates.
 
 ## Getting started
 
-T4Z8RA is currently available through the Google Play testing program.
-
-1. [Join the official testing community](https://groups.google.com/g/t4z8ra/).
-2. [Become a tester](https://play.google.com/apps/testing/com.tienanh109.t4z8ra).
-3. [Install the app from Google Play](https://play.google.com/store/apps/details?id=com.tienanh109.t4z8ra).
-4. Import your music and start remixing.
+[T4Z8RA is currently available on Play Store!](https://play.google.com/store/apps/details?id=com.tienanh109.t4z8ra&pcampaignid=web_share)
 
 ## Development
 
