@@ -8,7 +8,7 @@ A modern audio remixer for Android, designed for effortless
 music customization and real-time listening.
 
 ![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/Version-1.1.1-6366F1?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.1.2-6366F1?style=flat-square)
 ![Status](https://img.shields.io/badge/Development-Active-22C55E?style=flat-square)
 
 [Google Play](https://play.google.com/store/apps/details?id=com.tienanh109.t4z8ra) · [Become a Tester](https://play.google.com/apps/testing/com.tienanh109.t4z8ra) · [Join the Community](https://groups.google.com/g/t4z8ra/)
